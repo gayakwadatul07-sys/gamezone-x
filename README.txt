@@ -1,36 +1,7 @@
-GAMEZONE X — Starter Website
-============================
-
-FILES
-- index.html: page structure and content
-- style.css: responsive black + neon blue design
-- script.js: navigation, news filtering/search, sensitivity scaler,
-  practice planner, and local-only community board
-
-RUN LOCALLY
-1. Keep all three files in the same folder.
-2. Open index.html in a browser.
-3. Internet is only needed for the optional Google Fonts import.
-
-PUBLISH FREE USING CLOUDFLARE PAGES (ANDROID)
-1. Create/sign in to GitHub: https://github.com/
-2. Create a public repository named gamezone-x.
-3. Upload index.html, style.css and script.js to the repository root.
-4. Create/sign in to Cloudflare: https://dash.cloudflare.com/
-5. Open Workers & Pages > Create > Pages > Connect to Git.
-6. Choose your gamezone-x repository.
-7. Framework preset: None. Build command: leave blank.
-   Build output directory: / (or the root directory, depending on the form).
-8. Deploy. Cloudflare will provide a *.pages.dev address.
-9. Whenever you update files in GitHub, Cloudflare can redeploy automatically.
-
-IMPORTANT BEFORE LAUNCH
-- Replace demo article text with original, fact-checked articles.
-- The community board currently saves posts only on the visitor's own browser.
-  It is NOT a shared online forum. A real public community needs a backend/database.
-- The gaming tools are simple browser utilities, not official BGMI/PUBG settings.
-- Wallpaper designs are CSS artwork, not downloadable game assets.
-- Replace hello@example.com with a real contact address before publishing.
-- Add Privacy Policy, Terms, About and Contact pages before applying for ads.
-- Do not upload copyrighted game files, logos, leaked content or pirated downloads.
-- This starter has no live news API, user accounts, admin dashboard or ad integration.
+GAMEZONE X ADVANCED V2
+1. Replace index.html, style.css and script.js in the GitHub repository.
+2. Add manifest.webmanifest, sw.js and icon.svg to repository root.
+3. Commit changes to main.
+4. If Cloudflare is connected to Git, wait for deployment. If manually deployed, upload the files again.
+Features: responsive gaming portal, search/filter, BGMI practice baseline builder, copy/save settings, original wallpaper PNG generator, private local notes, install prompt and service-worker offline cache.
+Limitations: news are placeholders, no live news feed; notes/settings are local to each browser, not shared; BGMI values are illustrative practice starting points, not official recommendations.
