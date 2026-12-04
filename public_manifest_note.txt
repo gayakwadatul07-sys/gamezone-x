@@ -1,0 +1,1 @@
+Copy public/manifest.webmanifest and public/icon.svg into the public folder if using a custom public directory. This starter keeps them at the project root for simple static export; Next serves public assets only from /public.

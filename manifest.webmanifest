@@ -1,14 +1,13 @@
 {
-  "name": "GAMEZONE X \u2014 Gaming Hub",
+  "name": "GAMEZONE X GLOBAL",
   "short_name": "GAMEZONE X",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/",
   "display": "standalone",
-  "background_color": "#070b14",
-  "theme_color": "#070b14",
+  "background_color": "#050914",
+  "theme_color": "#050914",
   "icons": [
     {
-      "src": "icon.svg",
+      "src": "/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
